@@ -1,0 +1,7 @@
+{
+  "profiles": ["workspace-1", "workspace-2", "workspace-3", "workspace-4"],
+  "port": 4000,
+  "monthly_usage_limit_usd": 30,
+  "billing_interval_seconds": 900,
+  "cooldown_seconds": 90
+}
